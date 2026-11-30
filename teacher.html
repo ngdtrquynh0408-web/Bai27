@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý giáo viên</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand" href="index.html">Java Learning Hub</a>
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="theory.html">Lý thuyết</a>
+        <a href="practice.html">Bài tập</a>
+        <button class="link-button" id="logoutBtn">Đăng xuất</button>
+    </nav>
+</header>
+
+<main class="page-wrap">
+
+    <div class="page-title">
+        <span class="eyebrow">TEACHER DASHBOARD</span>
+        <h1>Trang quản lý giáo viên</h1>
+        <p>Quản lý bài tập, bộ kiểm thử và đề thi Java.</p>
+    </div>
+
+    <div class="mini-stats">
+        <div>
+            <strong id="totalExercises">0</strong>
+            <span>Tổng số bài tập</span>
+        </div>
+        <div>
+            <strong id="totalTests">0</strong>
+            <span>Tổng số bộ test</span>
+        </div>
+        <div>
+            <strong id="totalExams">0</strong>
+            <span>Tổng số đề</span>
+        </div>
+    </div>
+
+    <section class="panel">
+        <h2>Tạo bài tập mới</h2>
+
+        <form id="exerciseForm">
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label for="exTitle">Tên bài tập</label>
+                    <input type="text" id="exTitle" required>
+                </div>
+
+                <div class="field">
+                    <label for="exChapter">Chương</label>
+                    <input type="text" id="exChapter"
+                        placeholder="Ví dụ: Chương 2" required>
+                </div>
+
+                <div class="field">
+                    <label for="exLevel">Mức độ</label>
+                    <select id="exLevel">
+                        <option value="Dễ">Dễ</option>
+                        <option value="Trung bình">Trung bình</option>
+                        <option value="Khá">Khá</option>
+                        <option value="Khó">Khó</option>
+                    </select>
+                </div>
+
+                <div class="field full-field">
+                    <label for="exStatement">Nội dung đề bài</label>
+                    <textarea id="exStatement" rows="4" required></textarea>
+                </div>
+
+            </div>
+
+            <h3>Bộ dữ liệu kiểm thử</h3>
+            <p class="muted">
+                Nhập dữ liệu đầu vào và kết quả đầu ra tương ứng.
+                Mỗi test đúng được 2 điểm.
+            </p>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label>Test 1 - Input</label>
+                    <input id="test1in" required>
+                </div>
+                <div class="field">
+                    <label>Test 1 - Output</label>
+                    <input id="test1out" required>
+                </div>
+
+                <div class="field">
+                    <label>Test 2 - Input</label>
+                    <input id="test2in">
+                </div>
+                <div class="field">
+                    <label>Test 2 - Output</label>
+                    <input id="test2out">
+                </div>
+
+                <div class="field">
+                    <label>Test 3 - Input</label>
+                    <input id="test3in">
+                </div>
+                <div class="field">
+                    <label>Test 3 - Output</label>
+                    <input id="test3out">
+                </div>
+
+                <div class="field">
+                    <label>Test 4 - Input</label>
+                    <input id="test4in">
+                </div>
+                <div class="field">
+                    <label>Test 4 - Output</label>
+                    <input id="test4out">
+                </div>
+
+                <div class="field">
+                    <label>Test 5 - Input</label>
+                    <input id="test5in">
+                </div>
+                <div class="field">
+                    <label>Test 5 - Output</label>
+                    <input id="test5out">
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Lưu bài tập
+            </button>
+
+            <p id="formMessage" class="form-message"></p>
+
+        </form>
+    </section>
+
+    <section class="panel">
+        <h2>Danh sách bài tập</h2>
+        <div id="teacherExerciseList"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Tạo đề kiểm tra và đề thi</h2>
+
+        <form id="examForm">
+
+            <div class="field">
+                <label for="examTitle">Tên đề</label>
+                <input type="text" id="examTitle"
+                    placeholder="Nhập tên đề" required>
+            </div>
+
+            <div class="field">
+                <label for="examType">Loại đề</label>
+                <select id="examType">
+                    <option value="check">Bài kiểm tra</option>
+                    <option value="exam">Bài thi</option>
+                </select>
+            </div>
+
+            <p>Chọn bài tập đưa vào đề:</p>
+
+            <div id="examExerciseChoices" class="choice-list"></div>
+
+            <button type="submit" class="btn btn-primary">
+                Tạo đề
+            </button>
+
+            <p id="examMessage" class="form-message"></p>
+
+        </form>
+    </section>
+
+    <section class="panel">
+        <h2>Danh sách đề đã tạo</h2>
+        <div id="teacherExamList"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Kết quả học viên</h2>
+        <div id="submissionList"></div>
+    </section>
+
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/teacher.js"></script>
+
+</body>
+</html>

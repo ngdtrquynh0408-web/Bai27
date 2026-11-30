@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game 3 Levels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="241A010460bt26.html" class="logo">MY PORTFOLIO</a>
+
+    <div class="menu">
+        <a href="241A010460bt26.html">Trang chủ</a>
+        <a href="game.html">Game</a>
+        <a href="guide.html">Hướng dẫn</a>
+        <a href="description.html">Mô tả</a>
+    </div>
+</nav>
+
+<main class="game-container">
+
+    <h1>GAME KIỂM TRA TỐC ĐỘ PHẢN XẠ</h1>
+
+    <div class="game-info">
+        <div class="info-box">
+            Điểm: <span id="score">0</span>
+        </div>
+
+        <div class="info-box">
+            Thời gian: <span id="time">30</span>s
+        </div>
+
+        <div class="info-box">
+            Level: <span id="level">1</span>
+        </div>
+    </div>
+
+    <div class="controls">
+
+        <label for="duration">Thời gian:</label>
+
+        <select id="duration">
+            <option value="15">15 giây</option>
+            <option value="30" selected>30 giây</option>
+            <option value="45">45 giây</option>
+            <option value="60">60 giây</option>
+        </select>
+
+        <button id="startBtn">Bắt đầu</button>
+
+        <button id="colorBtn">Đổi màu nền</button>
+
+        <button id="playerBtn">Người chơi</button>
+
+    </div>
+
+    <div id="playerInfo"></div>
+
+    <div id="levelInfo">
+        Level 1 - Tốc độ chậm
+    </div>
+
+    <div id="arena">
+        <div id="target"></div>
+    </div>
+
+    <div id="result"></div>
+
+    <section class="leaderboard">
+        <h2>TOP 5 NGƯỜI CHƠI</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Hạng</th>
+                    <th>Người chơi</th>
+                    <th>Điểm</th>
+                </tr>
+            </thead>
+
+            <tbody id="topPlayers">
+            </tbody>
+        </table>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 - Trúc Quỳnh</p>
+</footer>
+
+<script src="game.js"></script>
+
+</body>
+</html>

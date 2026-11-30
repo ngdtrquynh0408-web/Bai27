@@ -1,0 +1,313 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #263238;
+    line-height: 1.6;
+}
+
+.navbar {
+    background: #1e293b;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+.home {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.profile {
+    max-width: 650px;
+    margin: auto;
+}
+
+.profile img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px #00000020;
+    margin-bottom: 20px;
+}
+
+.profile h1 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.profile p {
+    margin: 10px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.assignment-section {
+    padding: 40px 7%;
+}
+
+.assignment-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.card h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.game-container {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.game-container h1 {
+    margin-bottom: 25px;
+    color: #2563eb;
+}
+
+.game-info {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+.info-box {
+    background: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#score {
+    color: #16a34a;
+}
+
+#time {
+    color: #dc2626;
+}
+
+#level {
+    color: #7c3aed;
+}
+
+.controls {
+    margin: 20px;
+}
+
+button, select {
+    padding: 11px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled, select:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#playerInfo {
+    color: #7c3aed;
+    font-weight: bold;
+    margin: 15px;
+}
+
+#levelInfo {
+    margin: 15px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+#arena {
+    width: 600px;
+    height: 400px;
+    max-width: 100%;
+    background: #dbeafe;
+    border: 3px solid #2563eb;
+    border-radius: 12px;
+    margin: 20px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+#target {
+    width: 35px;
+    height: 35px;
+    background: #ef4444;
+    border-radius: 50%;
+    position: absolute;
+    display: none;
+    cursor: pointer;
+}
+
+#result {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 20px;
+    color: #16a34a;
+}
+
+.leaderboard {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.leaderboard h2 {
+    margin-bottom: 20px;
+    color: #2563eb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+th {
+    background: #2563eb;
+    color: white;
+}
+
+.content-page {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+}
+
+.content-page h1,
+.content-page h2 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.content-page p,
+.content-page li {
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .navbar {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .game-container {
+        padding: 10px;
+    }
+
+    #arena {
+        height: 350px;
+    }
+
+    .game-info {
+        gap: 10px;
+    }
+
+    .info-box {
+        font-size: 16px;
+    }
+}

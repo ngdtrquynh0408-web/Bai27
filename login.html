@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - Java Learning Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <a class="back-home" href="index.html">
+        ← Về trang chủ
+    </a>
+
+    <main class="auth-card">
+
+        <div class="auth-logo">J</div>
+
+        <span class="eyebrow">JAVA LEARNING HUB</span>
+
+        <h1>Chào mừng trở lại!</h1>
+
+        <p class="muted">
+            Đăng nhập để tiếp tục học tập và thực hành.
+        </p>
+
+        <form id="loginForm">
+
+            <label for="username">Tên đăng nhập</label>
+            <input
+                type="text"
+                id="username"
+                required
+                placeholder="Nhập tên đăng nhập"
+            >
+
+            <label for="password">Mật khẩu</label>
+            <input
+                type="password"
+                id="password"
+                required
+                placeholder="Nhập mật khẩu"
+            >
+
+            <label for="role">Vai trò</label>
+
+            <select id="role">
+                <option value="student">Sinh viên</option>
+                <option value="teacher">Giáo viên</option>
+            </select>
+
+            <button class="btn btn-primary full" type="submit">
+                Đăng nhập
+            </button>
+
+            <p id="loginMessage" class="form-message"></p>
+
+        </form>
+
+        <div class="demo-accounts">
+            <strong>Tài khoản dùng thử</strong>
+            <br>
+
+            Giáo viên:
+            <code>teacher</code> /
+            <code>123456</code>
+
+            <br>
+
+            Sinh viên:
+            <code>student</code> /
+            <code>123456</code>
+        </div>
+
+    </main>
+
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

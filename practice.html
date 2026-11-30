@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập Java</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>LUYỆN TẬP JAVA</h1>
+        <p>Thực hành lập trình theo từng cấp độ</p>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html">Trang chủ</a>
+        <a href="theory.html">Lý thuyết</a>
+        <a href="practice.html">Bài tập</a>
+        <a href="login.html">Đăng nhập</a>
+    </nav>
+
+    <main class="container">
+
+        <h2>Danh sách bài tập</h2>
+
+        <label for="levelFilter">Chọn mức độ:</label>
+
+        <select id="levelFilter">
+            <option value="all">Tất cả mức độ</option>
+            <option value="Dễ">Dễ</option>
+            <option value="Trung bình">Trung bình</option>
+            <option value="Khá">Khá</option>
+            <option value="Khó">Khó</option>
+        </select>
+
+        <div id="practiceList" class="grid">
+            <!-- Danh sách bài tập được hiển thị tại đây -->
+        </div>
+
+        <a href="index.html" class="btn">Quay về trang chủ</a>
+
+    </main>
+
+    <footer class="footer">
+        <p>Website học lập trình Java</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/theory.js"></script>
+
+</body>
+</html>

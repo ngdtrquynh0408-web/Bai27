@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Làm bài Java</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand" href="index.html">Java Learning Hub</a>
+    <nav>
+        <a href="student.html">Trang học viên</a>
+        <a href="theory.html">Lý thuyết</a>
+        <a href="index.html">Trang chủ</a>
+        <button class="link-button" id="logoutBtn">Đăng xuất</button>
+    </nav>
+</header>
+
+<main class="page-wrap exam-wrap">
+    <div class="page-title">
+        <span class="eyebrow">ASSESSMENT</span>
+        <h1 id="examPageTitle">Làm bài</h1>
+        <p>Nhập mã nguồn và kết quả đầu ra dự kiến cho từng bộ kiểm thử.</p>
+    </div>
+
+    <section class="panel">
+        <div class="form-grid">
+            <div class="field">
+                <label for="candidateName">Họ và tên</label>
+                <input id="candidateName" placeholder="Nhập họ tên">
+            </div>
+
+            <div class="field">
+                <label for="candidateId">Mã số sinh viên</label>
+                <input id="candidateId" placeholder="Nhập MSSV">
+            </div>
+
+            <div class="field full-field">
+                <label for="examSelect">Chọn đề</label>
+                <select id="examSelect"></select>
+            </div>
+        </div>
+
+        <div id="examContent" class="exam-content"></div>
+
+        <div class="submit-bar">
+            <button id="submitExam" class="btn btn-primary">
+                Nộp bài và chấm điểm
+            </button>
+            <a href="student.html" class="btn btn-outline">Quay lại</a>
+        </div>
+
+        <div id="gradingResult"></div>
+    </section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/exam.js"></script>
+
+</body>
+</html>
